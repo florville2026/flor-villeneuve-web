@@ -1,11 +1,12 @@
 ---
 interface Props {
   title: string;
+  tagline?: string;
   subtitle?: string;
   light?: boolean;
 }
 
-const { title, subtitle, light = false } = Astro.props;
+const { title, tagline, subtitle, light = false } = Astro.props;
 ---
 
 <div class="text-center mb-16 reveal">
@@ -16,6 +17,14 @@ const { title, subtitle, light = false } = Astro.props;
   ]}>
     {title}
   </h2>
+  {tagline && (
+    <p class:list={[
+      'font-heading font-normal tracking-[0.2em] mt-2 sm:mt-3 text-base sm:text-lg lg:text-xl',
+      light ? 'text-earth' : 'text-gold',
+    ]}>
+      {tagline}
+    </p>
+  )}
   {subtitle && (
     <p class:list={[
       'font-body font-light mt-4 sm:mt-5 text-lg sm:text-xl lg:text-2xl max-w-3xl mx-auto leading-relaxed',

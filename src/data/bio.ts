@@ -5,6 +5,7 @@ export interface BioFrameworkItem {
 
 export const bioData = {
   title: 'Florencia Villeneuve',
+  tagline: 'Nexokinésofia',
   subtitle: 'Acompañamiento e investigación en la arquitectura viva de las relaciones.',
   quote: {
     text: 'Enseña lo que quieres aprender.',
